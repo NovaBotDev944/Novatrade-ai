@@ -1,1 +1,88 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTrade AI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: white;
+    }
+    header {
+      padding: 22px;
+      background: #111c2e;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { color: #36d399; font-size: 22px; font-weight: bold; }
+    main { padding: 22px; max-width: 950px; margin: auto; }
+    .card {
+      background: #17243a;
+      padding: 20px;
+      border-radius: 14px;
+      margin: 16px 0;
+    }
+    .balance { font-size: 32px; color: #36d399; }
+    button {
+      border: 0;
+      padding: 13px 22px;
+      border-radius: 8px;
+      margin: 5px;
+      background: #16a779;
+      color: white;
+      font-weight: bold;
+    }
+    .stop { background: #dc4658; }
+    .muted { color: #aab8ca; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NovaTrade AI</div>
+    <div>DEMO MODE</div>
+  </header>
+  <main>
+    <h1>Your Trading Dashboard</h1>
+    <p class="muted">Welcome to your automated trading platform.</p>
+    <div class="card">
+      <p class="muted">Virtual account balance</p>
+      <div class="balance">$10,000.00</div>
+      <p>Demo funds only</p>
+    </div>
+    <div class="card">
+      <h2>Trading Bot</h2>
+      <p id="status">Status: Stopped</p>
+      <button onclick="startBot()">Start Bot</button>
+      <button class="stop" onclick="stopBot()">Stop Bot</button>
+      <p class="muted">Simulation only. No real trades are placed.</p>
+    </div>
+    <div class="card">
+      <h2>Market Watch</h2>
+      <h3>BTC / USDT</h3>
+      <p>$90,000.00</p>
+      <p class="muted">Illustrative sample price, not live market data.</p>
+    </div>
+    <div class="card">
+      <h2>Trade History</h2>
+      <p>No simulated trades yet.</p>
+    </div>
+  </main>
+  <script>
+    function startBot() {
+      document.getElementById("status").textContent =
+        "Status: Running in demo mode";
+    }
+    function stopBot() {
+      document.getElementById("status").textContent =
+        "Status: Stopped";
+    }
+  </script>
+</body>
+</html>
